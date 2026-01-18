@@ -1,0 +1,19 @@
+# Audit reports
+audit-report.json
+multi-model-audit-report.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
